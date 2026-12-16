@@ -1,3 +1,18 @@
+<<<<<<< HEAD
 .env 
 .venv/ 
 __pycache__/
+=======
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+.env.*
+!.env.example
+# Virtual environments
+.venv
+>>>>>>> 1c8d6b97fb734504e549c7ce8f727ce780bcdef3
