@@ -1,3 +1,11 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+.env 
+.venv/ 
+__pycache__/
+=======
+>>>>>>> 1398205a830806cf8c47af27966e3995f9731de8
 # Python-generated files
 __pycache__/
 *.py[oc]
@@ -10,3 +18,7 @@ wheels/
 !.env.example
 # Virtual environments
 .venv
+<<<<<<< HEAD
+=======
+>>>>>>> 1c8d6b97fb734504e549c7ce8f727ce780bcdef3
+>>>>>>> 1398205a830806cf8c47af27966e3995f9731de8
